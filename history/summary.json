@@ -275,19 +275,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.tlv.se.ico",
     "slug": "tlv",
     "status": "up",
-    "uptime": "80.18%",
-    "uptimeDay": "80.18%",
-    "uptimeWeek": "80.18%",
-    "uptimeMonth": "80.18%",
-    "uptimeYear": "80.18%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 948,
     "timeDay": 948,
     "timeWeek": 948,
     "timeMonth": 948,
     "timeYear": 948,
-    "dailyMinutesDown": {
-      "2026-12-01": 6
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Inera",
