@@ -1,6 +1,6 @@
-# Tandvårdsstatus
+# Tjänster inom tandvård STATUS
 
-Tandvårdsstatus visar om tjänsterna som svensk tandvård är beroende av fungerar: 1177, Försäkringskassan, e-recept, journal- och bokningssystem, e-legitimation och betaltjänster.
+Tjänster inom tandvård STATUS visar om tjänsterna som svensk tandvård är beroende av fungerar: 1177, Försäkringskassan, e-recept, journal- och bokningssystem, e-legitimation och betaltjänster.
 
 **Statussida:** https://streamdental.github.io/DentalDownDetect
 
@@ -45,4 +45,4 @@ Redigera listan `sites` i [`.upptimerc.yml`](./.upptimerc.yml) och spara. Status
 
 ## Licens och ursprung
 
-Byggd på [Upptime](https://github.com/upptime/upptime) av Anand Chowdhary, under [MIT-licensen](./LICENSE). Tandvårdsstatus har ingen koppling till de tjänster som övervakas.
+Byggd på [Upptime](https://github.com/upptime/upptime) av Anand Chowdhary, under [MIT-licensen](./LICENSE). Tjänster inom tandvård STATUS har ingen koppling till de tjänster som övervakas.

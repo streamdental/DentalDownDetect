@@ -1,4 +1,4 @@
-# Tandvårdsstatus – statussida för tjänster som svensk tandvård är beroende av.
+# Tjänster inom tandvård STATUS – statussida för tjänster som svensk tandvård är beroende av.
 # Bygger på Upptime (https://github.com/upptime/upptime), MIT-licens.
 owner: streamdental
 repo: DentalDownDetect
@@ -60,8 +60,8 @@ status-website:
   baseUrl: /DentalDownDetect
   logoUrl: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/stream-logo.png
   favicon: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/logo.svg
-  name: Tandvårdsstatus
-  introTitle: "**Tandvårdsstatus** visar om tjänsterna som svensk tandvård är beroende av fungerar just nu."
+  name: Tjänster inom tandvård STATUS
+  introTitle: "**Tjänster inom tandvård STATUS** visar om tjänsterna som svensk tandvård är beroende av fungerar just nu."
   introMessage: "Vi kontrollerar automatiskt 1177, Försäkringskassan, e-recept, journal- och bokningssystem, e-legitimation och betaltjänster ungefär var femte minut. Många system ligger bakom inloggning, så vi kan bara se om den publika sidan svarar. Sidan är oberoende och har ingen koppling till tjänsterna som övervakas."
   navbar:
     - title: Status
@@ -106,7 +106,7 @@ i18n:
   ms: ms
   loading: Laddar
   navGitHub: GitHub
-  footer: "Tandvårdsstatus bygger på [Upptime](https://upptime.js.org) (MIT-licens)."
+  footer: "Tjänster inom tandvård STATUS bygger på [Upptime](https://upptime.js.org) (MIT-licens)."
   rateLimitExceededTitle: För många förfrågningar
   rateLimitExceededIntro: "Du har gjort för många förfrågningar till GitHubs API under den senaste timmen. Försök igen om en stund."
   errorTitle: Ett fel uppstod
