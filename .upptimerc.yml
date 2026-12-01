@@ -14,7 +14,9 @@ sites:
   - name: Libretto
     url: https://www.libretto.se
   - name: Opus Dental
-    url: https://opusdentalonline.com
+    url: https://www.opusdentalonline.com
+    headers:
+      - "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
   - name: BankID
     url: https://www.bankid.com
   - name: Freja eID
