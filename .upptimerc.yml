@@ -7,6 +7,8 @@ sites:
   # Ordningen här är ordningen på statussidan
   - name: Försäkringskassan
     url: https://www.forsakringskassan.se
+  - name: Dentio
+    url: https://portal.dentio.com/
   - name: Frenda
     url: https://www.frenda.se
   - name: Muntra
