@@ -57,6 +57,7 @@ status-website:
   # Vill du använda en egen domän, ta bort baseUrl och lägg till t.ex. "cname: status.dindoman.se"
   baseUrl: /DentalDownDetect
   logoUrl: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/stream-logo.png
+  logoHref: https://www.streamdental.se
   favicon: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/logo.svg
   name: Tjänster inom tandvård STATUS
   introTitle: "**Tjänster inom tandvård STATUS** visar om tjänsterna som svensk tandvård är beroende av fungerar just nu."
