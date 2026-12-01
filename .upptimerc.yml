@@ -15,6 +15,10 @@ sites:
     url: https://www.libretto.se
   - name: Opus Dental
     url: https://www.opusdentalonline.com
+    # Opus spärrar GitHubs servrar (svarar 403 utanför Sverige). 403 räknas därför som att servern svarar.
+    expectedStatusCodes:
+      - 200
+      - 403
     headers:
       - "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
   - name: BankID
