@@ -45,14 +45,6 @@ sites:
     url: https://www.e-identitet.se
   - name: Nets
     url: https://www.nets.eu
-  - name: Folktandvården Stockholm
-    url: https://www.folktandvardenstockholm.se
-  - name: Folktandvården Västra Götaland
-    url: https://folktandvarden.vgregion.se
-  - name: Folktandvården Skåne
-    url: https://www.folktandvardenskane.se
-  - name: Praktikertjänst
-    url: https://www.praktikertjanst.se
 
 status-website:
   # Ingen egen domän ännu: sidan publiceras på https://streamdental.github.io/DentalDownDetect
