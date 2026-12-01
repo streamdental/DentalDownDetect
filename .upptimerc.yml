@@ -33,6 +33,10 @@ sites:
     url: https://www.zymego.com
   - name: Servicewell
     url: https://www.servicewell.se
+  - name: Rivr
+    url: https://status.rivr.app
+    # Läser Rivrs egen statussida (updown.io). Om någon av deras tjänster är nere visas Rivr som nere här.
+    __dangerous__body_down: "status down"
 
   # Övriga tjänster
   - name: 1177 Vårdguiden
