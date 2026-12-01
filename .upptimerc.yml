@@ -4,47 +4,47 @@ owner: streamdental
 repo: DentalDownDetect
 
 sites:
-  # Vård och myndigheter
+  # Ordningen här är ordningen på statussidan
+  - name: Försäkringskassan
+    url: https://www.forsakringskassan.se
+  - name: Frenda
+    url: https://www.frenda.se
+  - name: Muntra
+    url: https://www.muntra.com
+  - name: Libretto
+    url: https://www.libretto.se
+  - name: Opus Dental
+    url: https://www.opusdental.com
+  - name: BankID
+    url: https://www.bankid.com
+  - name: Freja eID
+    url: https://frejaeid.com
+  - name: Swish
+    url: https://www.swish.nu
+  - name: Vården
+    url: https://www.varden.se
+  - name: Zymego
+    url: https://www.zymego.com
+  - name: Servicewell
+    url: https://www.servicewell.se
+
+  # Övriga tjänster
   - name: 1177 Vårdguiden
     url: https://www.1177.se
   - name: 1177 e-tjänster
     url: https://e-tjanster.1177.se
-  - name: Försäkringskassan
-    url: https://www.forsakringskassan.se
   - name: E-recept (eHälsomyndigheten)
     url: https://www.ehalsomyndigheten.se
   - name: TLV
     url: https://www.tlv.se
   - name: Inera
     url: https://www.inera.se
-
-  # Journal- och bokningssystem
-  - name: Libretto
-    url: https://www.libretto.se
-  - name: Muntra
-    url: https://www.muntra.com
-  - name: Opus Dental
-    url: https://www.opusdental.com
   - name: Bokadirekt
     url: https://www.bokadirekt.se
-
-  # Inloggning och e-legitimation
-  - name: BankID
-    url: https://www.bankid.com
   - name: Svensk e-identitet
     url: https://www.e-identitet.se
-  - name: Freja eID
-    url: https://frejaeid.com
-
-  # Betalning och finansiering
-  - name: Swish
-    url: https://www.swish.nu
   - name: Nets
     url: https://www.nets.eu
-  - name: Frenda
-    url: https://www.frenda.se
-
-  # Vårdgivare
   - name: Folktandvården Stockholm
     url: https://www.folktandvardenstockholm.se
   - name: Folktandvården Västra Götaland
