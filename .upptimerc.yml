@@ -1,31 +1,117 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Tandvårdsstatus – statussida för tjänster som svensk tandvård är beroende av.
+# Bygger på Upptime (https://github.com/upptime/upptime), MIT-licens.
+owner: streamdental
+repo: DentalDownDetect
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  # Vård och myndigheter
+  - name: 1177 Vårdguiden
+    url: https://www.1177.se
+  - name: 1177 e-tjänster
+    url: https://e-tjanster.1177.se
+  - name: Försäkringskassan
+    url: https://www.forsakringskassan.se
+  - name: E-recept (eHälsomyndigheten)
+    url: https://www.ehalsomyndigheten.se
+  - name: TLV
+    url: https://www.tlv.se
+  - name: Inera
+    url: https://www.inera.se
+
+  # Journal- och bokningssystem
+  - name: Libretto
+    url: https://www.libretto.se
+  - name: Muntra
+    url: https://www.muntra.com
+  - name: Opus Dental
+    url: https://www.opusdental.com
+  - name: Bokadirekt
+    url: https://www.bokadirekt.se
+
+  # Inloggning och e-legitimation
+  - name: BankID
+    url: https://www.bankid.com
+  - name: Svensk e-identitet
+    url: https://www.e-identitet.se
+  - name: Freja eID
+    url: https://frejaeid.com
+
+  # Betalning och finansiering
+  - name: Swish
+    url: https://www.swish.nu
+  - name: Nets
+    url: https://www.nets.eu
+  - name: Frenda
+    url: https://www.frenda.se
+
+  # Vårdgivare
+  - name: Folktandvården Stockholm
+    url: https://www.folktandvardenstockholm.se
+  - name: Folktandvården Västra Götaland
+    url: https://folktandvarden.vgregion.se
+  - name: Folktandvården Skåne
+    url: https://www.folktandvardenskane.se
+  - name: Praktikertjänst
+    url: https://www.praktikertjanst.se
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  # Ingen egen domän ännu: sidan publiceras på https://streamdental.github.io/DentalDownDetect
+  # Vill du använda en egen domän, ta bort baseUrl och lägg till t.ex. "cname: status.dindoman.se"
+  baseUrl: /DentalDownDetect
+  logoUrl: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/logo.svg
+  favicon: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/logo.svg
+  name: Tandvårdsstatus
+  introTitle: "**Tandvårdsstatus** visar om tjänsterna som svensk tandvård är beroende av fungerar just nu."
+  introMessage: "Vi kontrollerar automatiskt 1177, Försäkringskassan, e-recept, journal- och bokningssystem, e-legitimation och betaltjänster ungefär var femte minut. Många system ligger bakom inloggning, så vi kan bara se om den publika sidan svarar. Sidan är oberoende och har ingen koppling till tjänsterna som övervakas."
   navbar:
     - title: Status
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+  i18n:
+    activeIncidents: Pågående störningar
+    allSystemsOperational: Alla tjänster fungerar
+    incidentReport: "Störningsrapport #$NUMBER →"
+    activeIncidentSummary: "Öppnad $DATE med $POSTS inlägg"
+    incidentTitle: "Störning #$NUMBER: $TITLE"
+    incidentDetails: Detaljer om störningen
+    incidentFixed: Åtgärdad
+    incidentOngoing: Pågår
+    incidentOpenedAt: Öppnad
+    incidentClosedAt: Stängd
+    incidentSubscribe: Prenumerera på uppdateringar
+    incidentViewOnGitHub: Visa på GitHub
+    incidentCommentSummary: "Skrivet $DATE av $AUTHOR"
+    incidentBack: "← Tillbaka till alla störningar"
+    pastIncidents: Tidigare störningar
+    pastIncidentsResolved: "Åtgärdad på $MINUTES minuter med $POSTS inlägg"
+    liveStatus: Aktuell status
+    overallUptime: "Total tillgänglighet: $UPTIME"
+    overallUptimeTitle: Total tillgänglighet
+    averageResponseTime: "Genomsnittlig svarstid: $TIMEms"
+    averageResponseTimeTitle: Genomsnittlig svarstid
+    sevelDayResponseTime: Svarstid senaste 7 dagarna
+    responseTimeMs: Svarstid (ms)
+    up: Fungerar
+    down: Nere
+    degraded: Långsam
+    ms: ms
+    loading: Laddar
+    navGitHub: GitHub
+    footer: "Tandvårdsstatus bygger på [Upptime](https://upptime.js.org) (MIT-licens)."
+    rateLimitExceededTitle: För många förfrågningar
+    rateLimitExceededIntro: "Du har gjort för många förfrågningar till GitHubs API under den senaste timmen. Försök igen om en stund."
+    errorTitle: Ett fel uppstod
+    errorIntro: Det gick inte att hämta den senaste statusen.
+    errorText: Kontrollera din internetanslutning och försök igen.
+    errorHome: Till startsidan
+    pastScheduledMaintenance: Tidigare planerat underhåll
+    scheduledMaintenance: Planerat underhåll
+    scheduledMaintenanceSummaryStarted: "Började $DATE och pågår i $DURATION minuter"
+    scheduledMaintenanceSummaryStarts: "Börjar $DATE och pågår i $DURATION minuter"
+    startedAt: Började
+    startsAt: Börjar
+    duration: Varaktighet
+    durationMin: "$DURATION minuter"
+    incidentCompleted: Avslutad
+    incidentScheduled: Planerad
