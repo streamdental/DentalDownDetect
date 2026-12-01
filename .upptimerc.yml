@@ -61,7 +61,8 @@ status-website:
   logoUrl: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/stream-logo.png
   logoHref: https://www.streamdental.se
   # Besöksstatistik med GoatCounter (cookiefri): https://streamdental.goatcounter.com
-  customHeadHtml: '<script data-goatcounter="https://streamdental.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+  # Sidans adress får sajtnamnet framför sig, så att alla Streams sajter kan dela samma GoatCounter-konto.
+  customHeadHtml: '<script>window.goatcounter = {path: function(p) { return location.host + p }}</script><script data-goatcounter="https://streamdental.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
   favicon: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/logo.svg
   name: Tjänster inom tandvård STATUS
   introTitle: "**Tjänster inom tandvård STATUS** visar om tjänsterna som svensk tandvård är beroende av fungerar just nu."
