@@ -220,19 +220,19 @@
     "url": "https://status.rivr.app",
     "icon": "https://icons.duckduckgo.com/ip3/status.rivr.app.ico",
     "slug": "rivr",
-    "status": "down",
-    "uptime": "98.82%",
-    "uptimeDay": "96.24%",
-    "uptimeWeek": "98.82%",
-    "uptimeMonth": "98.82%",
-    "uptimeYear": "98.82%",
-    "time": 359,
-    "timeDay": 389,
-    "timeWeek": 359,
-    "timeMonth": 359,
-    "timeYear": 359,
+    "status": "up",
+    "uptime": "96.62%",
+    "uptimeDay": "89.03%",
+    "uptimeWeek": "96.62%",
+    "uptimeMonth": "96.62%",
+    "uptimeYear": "96.62%",
+    "time": 366,
+    "timeDay": 403,
+    "timeWeek": 366,
+    "timeMonth": 366,
+    "timeYear": 366,
     "dailyMinutesDown": {
-      "2026-12-04": 54
+      "2026-12-04": 158
     }
   },
   {
