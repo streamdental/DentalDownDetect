@@ -65,26 +65,38 @@ status-website:
   customHeadHtml: '<script>window.goatcounter = {path: function(p) { return location.host + p }}</script><script data-goatcounter="https://streamdental.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
   # "Rapportera problem"-länk vid varje tjänst. Länken går till formuläret på streamdental.se
   # med tjänstens slug i ?tjanst=, så att rätt tjänst är förvald.
-  css: ".rapportera-problem{display:inline-block;margin-top:.4rem;font-size:.85rem;text-decoration:underline!important}"
+  css: ".rapportera-problem{display:inline-block;margin-top:.4rem;font-size:.85rem;text-decoration:underline!important}.antal-rapporter{display:inline-block;margin:.4rem .6rem 0 0;font-size:.85rem;font-weight:bold;color:#b45309}"
+  # Antal rapporter senaste 24 timmarna hämtas från streamdental.se och visas bara för tjänster som har rapporter.
   js: >-
     (function(){
     var FORM="https://streamdental.se/rapportera-problem/";
+    var API="https://streamdental.se/wp-json/statusrapporter/v1/antal";
+    var counts={};
     function add(){
     var links=document.querySelectorAll("section.live-status article h4 a, article h4 a[href*='/history/']");
     for(var i=0;i<links.length;i++){
     var a=links[i],art=a.closest("article");
-    if(!art||art.querySelector(".rapportera-problem"))continue;
+    if(!art)continue;
     var m=(a.getAttribute("href")||"").match(/\/history\/([^/?#]+)/);
     if(!m)continue;
+    var slug=m[1],box=art.querySelector(".rapport-rad");
+    if(!box){
+    box=document.createElement("div");box.className="rapport-rad";
     var r=document.createElement("a");
     r.className="rapportera-problem";
-    r.href=FORM+"?tjanst="+encodeURIComponent(m[1]);
+    r.href=FORM+"?tjanst="+encodeURIComponent(slug);
     r.target="_blank";r.rel="noopener";
     r.textContent="Rapportera problem";
-    var d=document.createElement("div");d.appendChild(r);art.appendChild(d);
+    box.appendChild(r);art.appendChild(box);
+    }
+    var n=counts[slug]||0,c=box.querySelector(".antal-rapporter");
+    var t=n?(n+(n===1?" rapport":" rapporter")+" senaste 24 tim"):"";
+    if(n&&!c){c=document.createElement("span");c.className="antal-rapporter";box.insertBefore(c,box.firstChild);}
+    if(c&&c.textContent!==t){if(n){c.textContent=t;}else{c.remove();}}
     }}
+    function load(){fetch(API).then(function(r){return r.json();}).then(function(d){counts=d||{};add();}).catch(function(){});}
     new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});
-    document.addEventListener("DOMContentLoaded",add);add();
+    document.addEventListener("DOMContentLoaded",add);add();load();setInterval(load,120000);
     })();
   favicon: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/logo.svg
   name: Tjänster inom tandvård STATUS
