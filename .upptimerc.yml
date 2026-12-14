@@ -63,6 +63,29 @@ status-website:
   # Besöksstatistik med GoatCounter (cookiefri): https://streamdental.goatcounter.com
   # Sidans adress får sajtnamnet framför sig, så att alla Streams sajter kan dela samma GoatCounter-konto.
   customHeadHtml: '<script>window.goatcounter = {path: function(p) { return location.host + p }}</script><script data-goatcounter="https://streamdental.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+  # "Rapportera problem"-länk vid varje tjänst. Länken går till formuläret på streamdental.se
+  # med tjänstens slug i ?tjanst=, så att rätt tjänst är förvald.
+  css: ".rapportera-problem{display:inline-block;margin-top:.4rem;font-size:.85rem;text-decoration:underline!important}"
+  js: >-
+    (function(){
+    var FORM="https://streamdental.se/rapportera-problem/";
+    function add(){
+    var links=document.querySelectorAll("section.live-status article h4 a, article h4 a[href*='/history/']");
+    for(var i=0;i<links.length;i++){
+    var a=links[i],art=a.closest("article");
+    if(!art||art.querySelector(".rapportera-problem"))continue;
+    var m=(a.getAttribute("href")||"").match(/\/history\/([^/?#]+)/);
+    if(!m)continue;
+    var r=document.createElement("a");
+    r.className="rapportera-problem";
+    r.href=FORM+"?tjanst="+encodeURIComponent(m[1]);
+    r.target="_blank";r.rel="noopener";
+    r.textContent="Rapportera problem";
+    var d=document.createElement("div");d.appendChild(r);art.appendChild(d);
+    }}
+    new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});
+    document.addEventListener("DOMContentLoaded",add);add();
+    })();
   favicon: https://raw.githubusercontent.com/streamdental/DentalDownDetect/master/assets/logo.svg
   name: Tjänster inom tandvård STATUS
   introTitle: "**Tjänster inom tandvård STATUS** visar om tjänsterna som svensk tandvård är beroende av fungerar just nu."
