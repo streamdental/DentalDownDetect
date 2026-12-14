@@ -65,8 +65,9 @@ status-website:
   customHeadHtml: '<script>window.goatcounter = {path: function(p) { return location.host + p }}</script><script data-goatcounter="https://streamdental.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
   # "Rapportera problem"-länk vid varje tjänst. Länken går till formuläret på streamdental.se
   # med tjänstens slug i ?tjanst=, så att rätt tjänst är förvald.
-  css: ".rapportera-problem{display:inline-block;margin-top:.4rem;font-size:.85rem;text-decoration:underline!important}.antal-rapporter{display:inline-block;margin:.4rem .6rem 0 0;font-size:.85rem;font-weight:bold;color:#b45309}"
+  css: "section.live-status{display:flex;flex-direction:column;gap:.5rem}section.live-status article+article{margin-top:0}.rapport-rad{position:relative;z-index:1}.rapport-rad a::after{display:none}.rapportera-problem{display:inline-block;margin-top:.4rem;font-size:.85rem;text-decoration:underline!important}.antal-rapporter{display:inline-block;margin:.4rem .6rem 0 0;font-size:.85rem;font-weight:bold;color:#b45309}"
   # Antal rapporter senaste 24 timmarna hämtas från streamdental.se och visas bara för tjänster som har rapporter.
+  # Tjänsten med flest rapporter sorteras överst (CSS order, övriga behåller ordningen nedan).
   js: >-
     (function(){
     var FORM="https://streamdental.se/rapportera-problem/";
@@ -90,6 +91,7 @@ status-website:
     box.appendChild(r);art.appendChild(box);
     }
     var n=counts[slug]||0,c=box.querySelector(".antal-rapporter");
+    var o=n?String(-n):"";if(art.style.order!==o)art.style.order=o;
     var t=n?(n+(n===1?" rapport":" rapporter")+" senaste 24 tim"):"";
     if(n&&!c){c=document.createElement("span");c.className="antal-rapporter";box.insertBefore(c,box.firstChild);}
     if(c&&c.textContent!==t){if(n){c.textContent=t;}else{c.remove();}}
